@@ -1,0 +1,7 @@
+﻿Crystal Adventure | Unity 6000.7.0f1
+
+No Unity Hub, adicione a pasta CrystalAdventure. Abra Assets/Scenes/Level01.unity e pressione Play. Os cenários em pixel art e o painel são gerados ao jogar.
+
+Use A/D ou as setas para andar, Shift esquerdo para correr, Espaço para pular e W/S ou as setas para subir e descer na escada. Esc pausa. R reinicia a fase ou inicia uma nova partida depois da vitória.
+
+Alcance o portal de cada fase. Os 20 cristais são opcionais. O placar acumula pontos entre fases. Ao perder três vidas, você volta ao início da fase atual e mantém os pontos das fases anteriores.
